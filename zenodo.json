@@ -1,0 +1,37 @@
+{
+  "title": "The predictability landscape of the human olfactory receptor panel: data and code",
+  "upload_type": "dataset",
+  "description": "Reproducibility archive for the paper \"The predictability landscape of the human olfactory receptor panel: which human ORs are learnable from molecular embeddings, and what structure of the ligand set determines learnability\" (draft v4, April 2026). Includes (a) the harmonized M2OR-derived 187 x 159 activation matrix (deduplicated at the gene level), (b) six molecular embeddings of the 187-molecule panel (Morgan, PCA-Morgan, POM, desc-Morgan, scrambled-POM, ChemBERTa), (c) per-receptor ROC-AUC tables under stratified 5-fold CV ridge-logistic regression, permutation-null distribution, and 200-bootstrap 95% CIs, (d) coherence features and OLS/GLM regression results, (e) six main-text figures, and (f) all analysis code including the deduplication step, the scrambled-POM training driver, and the ChemBERTa fine-tune. Paper PDF + LaTeX + Markdown sources included. See README.md for contents and reproduction instructions.",
+  "creators": [
+    {
+      "name": "Ohagwu, Michael",
+      "affiliation": "Independent"
+    }
+  ],
+  "keywords": [
+    "olfactory receptor",
+    "olfaction",
+    "molecular embeddings",
+    "ChemBERTa",
+    "Principal Odor Map",
+    "POM",
+    "Morgan fingerprints",
+    "chemosensory machine learning",
+    "GPCR",
+    "M2OR",
+    "GS-LF",
+    "descriptor supervision",
+    "receptor pharmacology"
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/obiohagwu/track4-or-predictability",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Companion chemRxiv preprint DOI to be added once posted. Code is MIT-licensed; data and paper are CC-BY 4.0."
+}

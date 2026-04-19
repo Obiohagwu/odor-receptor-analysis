@@ -1,0 +1,4 @@
+or_id,gene_symbol,class,n_train,n_test,n_train_pos,n_test_pos,heldout_auc_morgan,heldout_auc_pom
+hOR1A1,OR1A1,POM-only,130,11,37,2,0.8333333333333334,0.7777777777777778
+hOR2C1,OR2C1,all,94,11,4,1,1.0,1.0
+hOR2J2,OR2J2,POM-only,93,11,15,2,0.33333333333333337,0.38888888888888895
